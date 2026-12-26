@@ -65,6 +65,8 @@ export const EVENTS: EventModel[] = [
   },
 ];
 
+const favorites = signal<number[]>([]);
+
 @Component({
   selector: 'app-event-list',
   imports: [EventCard],
@@ -73,4 +75,13 @@ export const EVENTS: EventModel[] = [
 })
 export class EventList {
   events = signal(EVENTS);
+  favorites = favorites;
+
+  toggleFavorite(id: number) {
+    if (this.favorites().includes(id)) {
+      this.favorites.update((ids) => ids.filter((i) => i !== id));
+    } else {
+      this.favorites.update((ids) => [...ids, id]);
+    }
+  }
 }

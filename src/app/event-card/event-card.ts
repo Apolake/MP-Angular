@@ -1,5 +1,5 @@
 import { CurrencyPipe, DatePipe, UpperCasePipe } from '@angular/common';
-import { Component, input } from '@angular/core';
+import { Component, input, output } from '@angular/core';
 import { EventModel } from '../event.model';
 
 @Component({
@@ -10,4 +10,6 @@ import { EventModel } from '../event.model';
 })
 export class EventCard {
   event = input.required<EventModel>();
+  favorite = input(false);
+  toggle = output();
 }

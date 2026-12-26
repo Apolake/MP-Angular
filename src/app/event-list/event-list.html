@@ -1,8 +1,13 @@
 <h1>Events</h1>
+<p>Favorites: {{ favorites().length }}</p>
 
 <div class="list">
   @for (event of events(); track event.id) {
-    <app-event-card [event]="event" />
+    <app-event-card
+      [event]="event"
+      [favorite]="favorites().includes(event.id)"
+      (toggle)="toggleFavorite(event.id)"
+    />
   } @empty {
     <p>No events available</p>
   }
