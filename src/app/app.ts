@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
+import { EventList } from './event-list/event-list';
 import { Header } from './header/header';
 
 @Component({
   selector: 'app-root',
-  imports: [Header],
+  imports: [Header, EventList],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })

@@ -1,0 +1,33 @@
+.card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+}
+
+img {
+  flex: 0 0 200px;
+  width: 200px;
+  height: 100px;
+  display: block;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+}
+
+h3 {
+  margin: 0 0 6px;
+  font-size: 20px;
+}
+
+.content p {
+  margin: 3px 0;
+  color: #4b5563;
+}

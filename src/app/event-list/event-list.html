@@ -1,0 +1,9 @@
+<h1>Events</h1>
+
+<div class="list">
+  @for (event of events(); track event.id) {
+    <app-event-card [event]="event" />
+  } @empty {
+    <p>No events available</p>
+  }
+</div>

@@ -1,0 +1,9 @@
+<div class="card">
+  <img [src]="event().imageUrl" [alt]="event().title" />
+  <div class="content">
+    <h3>{{ event().title }}</h3>
+    <p>{{ event().category | uppercase }}</p>
+    <p>{{ event().date | date: 'dd/MM/yyyy' }}</p>
+    <p>{{ event().price | currency }}</p>
+  </div>
+</div>
