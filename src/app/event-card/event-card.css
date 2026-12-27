@@ -55,3 +55,10 @@ button:hover {
 .active:hover {
   background: #14532d;
 }
+
+a {
+  display: block;
+  margin-top: 10px;
+  color: #166534;
+  font-weight: 500;
+}

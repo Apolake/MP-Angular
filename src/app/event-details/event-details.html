@@ -1,0 +1,12 @@
+@if (event(); as e) {
+  <h1>{{ e.title }}</h1>
+  <img [src]="e.imageUrl" [alt]="e.title" />
+  <p>{{ e.description }}</p>
+  <p>Category: {{ e.category }}</p>
+  <p>Date: {{ e.date | date: 'dd/MM/yyyy' }}</p>
+  <p>Place: {{ e.place }}</p>
+  <p>Price: {{ e.price | currency }}</p>
+} @else {
+  <h1>Event not found</h1>
+  <p>No event has this id.</p>
+}

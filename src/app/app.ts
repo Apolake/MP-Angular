@@ -1,10 +1,10 @@
 import { Component } from '@angular/core';
-import { EventList } from './event-list/event-list';
+import { RouterOutlet } from '@angular/router';
 import { Header } from './header/header';
 
 @Component({
   selector: 'app-root',
-  imports: [Header, EventList],
+  imports: [Header, RouterOutlet],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
