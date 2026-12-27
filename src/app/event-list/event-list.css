@@ -3,3 +3,12 @@
   grid-template-columns: 1fr;
   gap: 16px;
 }
+
+select {
+  margin-bottom: 20px;
+  padding: 8px 10px;
+  font: inherit;
+  background: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+}

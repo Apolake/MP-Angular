@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component, computed, signal } from '@angular/core';
+import { FormsModule } from '@angular/forms';
 import { EventCard } from '../event-card/event-card';
 import { EventModel } from '../event.model';
 
@@ -69,13 +70,18 @@ const favorites = signal<number[]>([]);
 
 @Component({
   selector: 'app-event-list',
-  imports: [EventCard],
+  imports: [EventCard, FormsModule],
   templateUrl: './event-list.html',
   styleUrl: './event-list.css',
 })
 export class EventList {
   events = signal(EVENTS);
   favorites = favorites;
+  categories = ['All', 'Workshop', 'Talk', 'Competition', 'Meetup'];
+  category = signal('All');
+  filteredEvents = computed(() =>
+    this.events().filter((e) => this.category() === 'All' || e.category === this.category()),
+  );
 
   toggleFavorite(id: number) {
     if (this.favorites().includes(id)) {
